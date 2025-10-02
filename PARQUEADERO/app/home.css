@@ -1,0 +1,119 @@
+/* Fondo tipo asfalto */
+body {
+    background: #2c2c2c url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 28px;
+    color: #fff;
+}
+
+/* Título principal */
+h1 {
+    color: #FFD600;
+    text-align: center;
+    margin-bottom: 28px;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 3px #000;
+}
+
+/* Tabla principal */
+table {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+    border-collapse: collapse;
+    background: #333;
+    border: 3px solid #FFD600;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.6);
+}
+
+/* Encabezado */
+thead th {
+    background: #FFD600;
+    color: #222;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    padding: 14px 10px;
+    text-align: center;
+    border-bottom: 3px solid #FFA000;
+}
+
+/* Celdas */
+tbody td {
+    padding: 12px;
+    border-bottom: 1px solid #555;
+    font-size: 0.95rem;
+    text-align: center;
+    color: #FFD600;
+}
+
+/* Primera columna (Documento) destacada */
+tbody td:first-child {
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Filas alternadas */
+tbody tr:nth-child(even) {
+    background: #2a2a2a;
+}
+
+/* Estado "En curso" */
+tbody td:contains("En curso"),
+.en-curso {
+    background: #444;
+    color: #FFA000;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* Total a pagar */
+td.total {
+    font-weight: bold;
+    color: #FFD600;
+}
+
+/* Botón Generar PDF */
+a[target="_blank"] {
+    display: inline-block;
+    background: linear-gradient(90deg, #FFD600 60%, #FFA000 100%);
+    color: #222;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    transition: transform 0.15s ease, background 0.2s ease;
+}
+
+a[target="_blank"]:hover {
+    background: linear-gradient(90deg, #FFA000 60%, #FFD600 100%);
+    transform: translateY(-2px);
+}
+
+/* Mensaje "no hay registros" */
+tbody td[colspan="6"] {
+    text-align: center;
+    padding: 28px;
+    color: #ccc;
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    thead th, tbody td {
+        font-size: 0.85rem;
+        padding: 10px 8px;
+    }
+}
